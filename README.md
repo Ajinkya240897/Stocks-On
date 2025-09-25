@@ -1,0 +1,1 @@
+# Stocks On — India Stock Predictor\nRun with Streamlit Cloud (upload repo)\n
